@@ -1,5 +1,22 @@
 # Directbox Series
 
+<p align="center"><img src="docs/media/banner.svg" alt="Directbox Series — Native execution research" width="100%"></p>
+
+<p align="center"><strong>Exploring the technical boundaries of native Xbox Series X|S execution on Windows.</strong></p>
+
+<p align="center">
+  <img alt="Status: concept and research" src="https://img.shields.io/badge/status-research%20prototype-b38a42?style=flat-square">
+  <img alt="Target: Windows x86-64" src="https://img.shields.io/badge/target-Windows%20x86--64-0078D4?style=flat-square">
+  <a href="LICENSE"><img alt="License: MIT" src="https://img.shields.io/badge/license-MIT-506779?style=flat-square"></a>
+  <a href="https://github.com/Zaxaerith/DirectboxSeries/actions/workflows/peprobe.yml"><img alt="PEProbe CI" src="https://github.com/Zaxaerith/DirectboxSeries/actions/workflows/peprobe.yml/badge.svg?branch=main"></a>
+</p>
+<p align="center"><a href="docs/engineering-blueprint.md"><strong>Engineering blueprint</strong></a> · <a href="docs/architecture.md">Architecture proposal</a> · <a href="prototypes/README.md">PEProbe prototype</a> · <a href="ROADMAP.md">Roadmap</a></p>
+<p align="center">Native code · Runtime interfaces · Graphics translation · Reproducible evidence</p>
+
+> Research-stage project, not a released compatibility layer. Commercial game execution is not demonstrated.
+
+---
+
 **Exploring a native-execution compatibility layer for Xbox Series X|S software on Windows.**
 
 > Project Scarlett, meet the PC.
